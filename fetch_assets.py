@@ -24,10 +24,18 @@ FAVICON_URL = ("https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON"
 
 
 def decode_b64_files() -> None:
-    for b64 in sorted(ROOT.rglob("*.b64")):
-        target = b64.with_suffix("")
-        target.write_bytes(base64.b64decode(b64.read_text()))
-        print(f"decoded {b64.relative_to(ROOT)} -> {target.relative_to(ROOT)}")
+    # Plain *.b64 files, plus split parts (*.b64.1, *.b64.2, ...) for files
+    # too large to ship in one piece.
+    groups: dict[Path, list[Path]] = {}
+    for p in ROOT.rglob("*.b64*"):
+        if p.suffix == ".b64":
+            groups.setdefault(p.with_suffix(""), []).append(p)
+        elif p.suffix[1:].isdigit() and p.name.split(".")[-2] == "b64":
+            groups.setdefault(p.with_suffix("").with_suffix(""), []).append(p)
+    for target, parts in sorted(groups.items()):
+        text = "".join(p.read_text() for p in sorted(parts))
+        target.write_bytes(base64.b64decode(text))
+        print(f"decoded {[p.name for p in sorted(parts)]} -> {target.relative_to(ROOT)}")
 
 
 def build_reference() -> None:

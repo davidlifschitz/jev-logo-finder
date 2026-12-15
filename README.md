@@ -63,6 +63,15 @@ across 285 requests, about **$0.042** at $42 per billion input tokens,
   final Choice picked "none" (confidence 0.99); in native pixel style it
   picked the true glyph (0.72 probability).
 
+## Video presentation
+
+A 3-minute narrated slide presentation of the approach lives in
+`video/jev-logo-finder-presentation.mp4` (run `python fetch_assets.py` to
+restore it from its base64 form). It is a deadpan corporate keynote —
+"LogoVision Industries" pitching the finder to stakeholders — with every
+number taken from the real run. Build scripts and the narration text are in
+`video/` (`build_slides.py`, `assemble.py`, `narration.md`).
+
 ## Run it
 
 ```bash
