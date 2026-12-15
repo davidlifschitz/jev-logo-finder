@@ -1,0 +1,6 @@
+.cache/
+__pycache__/
+*.pyc
+out_pseudo/
+experiments/
+.env

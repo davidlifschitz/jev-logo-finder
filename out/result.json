@@ -1,0 +1,608 @@
+{
+ "winner_glyph_id": 964,
+ "bbox_px": {
+  "x0": 847,
+  "y0": 431,
+  "x1": 865,
+  "y1": 455
+ },
+ "center_px": {
+  "x": 856.0,
+  "y": 443.0
+ },
+ "center_normalized": {
+  "x": 0.7097844112769486,
+  "y": 0.6524300441826215
+ },
+ "image_size": [
+  1206,
+  679
+ ],
+ "glyph_count": 1460,
+ "verify": {
+  "rank": 0.61416875,
+  "noul": 0.49,
+  "score": 2.665,
+  "pixel_rank": 0.542875,
+  "mask_rank": 0.39825,
+  "atomic_agreement": 0.94375,
+  "pixel_pairs": [
+   {
+    "noul": 0.42,
+    "score": 2.43,
+    "rank": 0.47624999999999995,
+    "p_identical": 0.12
+   },
+   {
+    "noul": 0.56,
+    "score": 2.9,
+    "rank": 0.6095,
+    "p_identical": 0.19
+   }
+  ],
+  "mask_pair": {
+   "noul": 0.36,
+   "score": 1.95,
+   "rank": 0.39825,
+   "p_identical": 0.02
+  },
+  "features": {
+   "taller_than_wide": 0.89,
+   "two_cubes": 0.39,
+   "center_diamond": 0.59,
+   "rotational_symmetry": 0.11,
+   "hexagon_outline": 0.12,
+   "diagonal_offset": 0.75,
+   "pointed_top": 0.27,
+   "line_art": 0.58
+  },
+  "reference_features": {
+   "taller_than_wide": 0.93,
+   "two_cubes": 0.41,
+   "center_diamond": 0.44,
+   "rotational_symmetry": 0.1,
+   "hexagon_outline": 0.17,
+   "diagonal_offset": 0.69,
+   "pointed_top": 0.36,
+   "line_art": 0.61
+  }
+ },
+ "screen": {
+  "noul": 0.63,
+  "score": 2.82,
+  "rank": 0.6525
+ },
+ "final_choice": {
+  "type": "choice",
+  "choice": "g964",
+  "confidence": 0.7,
+  "probabilities": {
+   "g964": 0.73,
+   "g823": 0.0,
+   "g849": 0.0,
+   "g1009": 0.0,
+   "g75": 0.0,
+   "g1456": 0.0,
+   "g124": 0.0,
+   "g790": 0.0,
+   "none": 0.27
+  }
+ },
+ "choice_agrees_with_pair_tests": true,
+ "box_verify": {
+  "present_noul": 0.42,
+  "box": {
+   "top": 0.46,
+   "bottom": 0.55,
+   "left": 0.46,
+   "right": 0.54
+  },
+  "confidence": 0.68,
+  "box_px": {
+   "x0": 847.2,
+   "y0": 434.2,
+   "x1": 864.8,
+   "y1": 454.0
+  },
+  "center_distance_px": 1.1000000000000227,
+  "zoom_region": [
+   746,
+   333,
+   966,
+   553
+  ]
+ },
+ "top_screen": [
+  {
+   "glyph": 964,
+   "noul": 0.63,
+   "score": 2.82,
+   "rank": 0.6525
+  },
+  {
+   "glyph": 190,
+   "noul": 0.22,
+   "score": 1.53,
+   "rank": 0.26875
+  },
+  {
+   "glyph": 823,
+   "noul": 0.22,
+   "score": 1.53,
+   "rank": 0.26875
+  },
+  {
+   "glyph": 1085,
+   "noul": 0.2,
+   "score": 1.19,
+   "rank": 0.22924999999999998
+  },
+  {
+   "glyph": 849,
+   "noul": 0.2,
+   "score": 1.11,
+   "rank": 0.22325
+  },
+  {
+   "glyph": 790,
+   "noul": 0.18,
+   "score": 1.29,
+   "rank": 0.22275
+  },
+  {
+   "glyph": 1259,
+   "noul": 0.17,
+   "score": 1.38,
+   "rank": 0.22249999999999998
+  },
+  {
+   "glyph": 32,
+   "noul": 0.17,
+   "score": 1.3,
+   "rank": 0.2165
+  },
+  {
+   "glyph": 512,
+   "noul": 0.19,
+   "score": 1.09,
+   "rank": 0.21475
+  },
+  {
+   "glyph": 164,
+   "noul": 0.18,
+   "score": 1.18,
+   "rank": 0.2145
+  },
+  {
+   "glyph": 731,
+   "noul": 0.16,
+   "score": 1.13,
+   "rank": 0.19674999999999998
+  },
+  {
+   "glyph": 364,
+   "noul": 0.16,
+   "score": 1.0,
+   "rank": 0.187
+  },
+  {
+   "glyph": 361,
+   "noul": 0.15,
+   "score": 1.08,
+   "rank": 0.186
+  },
+  {
+   "glyph": 1009,
+   "noul": 0.17,
+   "score": 0.88,
+   "rank": 0.185
+  },
+  {
+   "glyph": 1265,
+   "noul": 0.15,
+   "score": 1.06,
+   "rank": 0.1845
+  }
+ ],
+ "top_verify": [
+  {
+   "glyph": 964,
+   "rank": 0.61416875,
+   "noul": 0.49,
+   "score": 2.665,
+   "pixel_rank": 0.542875,
+   "mask_rank": 0.39825,
+   "atomic_agreement": 0.94375,
+   "pixel_pairs": [
+    {
+     "noul": 0.42,
+     "score": 2.43,
+     "rank": 0.47624999999999995,
+     "p_identical": 0.12
+    },
+    {
+     "noul": 0.56,
+     "score": 2.9,
+     "rank": 0.6095,
+     "p_identical": 0.19
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.36,
+    "score": 1.95,
+    "rank": 0.39825,
+    "p_identical": 0.02
+   },
+   "features": {
+    "taller_than_wide": 0.89,
+    "two_cubes": 0.39,
+    "center_diamond": 0.59,
+    "rotational_symmetry": 0.11,
+    "hexagon_outline": 0.12,
+    "diagonal_offset": 0.75,
+    "pointed_top": 0.27,
+    "line_art": 0.58
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 823,
+   "rank": 0.3828625,
+   "noul": 0.155,
+   "score": 1.43,
+   "pixel_rank": 0.21575,
+   "mask_rank": 0.2085,
+   "atomic_agreement": 0.89,
+   "pixel_pairs": [
+    {
+     "noul": 0.16,
+     "score": 1.48,
+     "rank": 0.22299999999999998,
+     "p_identical": 0.04
+    },
+    {
+     "noul": 0.15,
+     "score": 1.38,
+     "rank": 0.2085,
+     "p_identical": 0.02
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.15,
+    "score": 1.38,
+    "rank": 0.2085,
+    "p_identical": 0.02
+   },
+   "features": {
+    "taller_than_wide": 0.62,
+    "two_cubes": 0.46,
+    "center_diamond": 0.5,
+    "rotational_symmetry": 0.14,
+    "hexagon_outline": 0.12,
+    "diagonal_offset": 0.58,
+    "pointed_top": 0.14,
+    "line_art": 0.57
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 849,
+   "rank": 0.359475,
+   "noul": 0.245,
+   "score": 1.38,
+   "pixel_rank": 0.275,
+   "mask_rank": 0.056749999999999995,
+   "atomic_agreement": 0.7875,
+   "pixel_pairs": [
+    {
+     "noul": 0.21,
+     "score": 1.37,
+     "rank": 0.24975,
+     "p_identical": 0.03
+    },
+    {
+     "noul": 0.28,
+     "score": 1.39,
+     "rank": 0.30025,
+     "p_identical": 0.03
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.05,
+    "score": 0.29,
+    "rank": 0.056749999999999995,
+    "p_identical": 0.0
+   },
+   "features": {
+    "taller_than_wide": 0.33,
+    "two_cubes": 0.25,
+    "center_diamond": 0.39,
+    "rotational_symmetry": 0.18,
+    "hexagon_outline": 0.19,
+    "diagonal_offset": 0.52,
+    "pointed_top": 0.18,
+    "line_art": 0.17
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 1009,
+   "rank": 0.34561875000000003,
+   "noul": 0.225,
+   "score": 1.3650000000000002,
+   "pixel_rank": 0.259875,
+   "mask_rank": 0.03375,
+   "atomic_agreement": 0.78375,
+   "pixel_pairs": [
+    {
+     "noul": 0.23,
+     "score": 1.37,
+     "rank": 0.26375000000000004,
+     "p_identical": 0.03
+    },
+    {
+     "noul": 0.22,
+     "score": 1.36,
+     "rank": 0.256,
+     "p_identical": 0.03
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.03,
+    "score": 0.17,
+    "rank": 0.03375,
+    "p_identical": 0.0
+   },
+   "features": {
+    "taller_than_wide": 0.5,
+    "two_cubes": 0.21,
+    "center_diamond": 0.26,
+    "rotational_symmetry": 0.13,
+    "hexagon_outline": 0.14,
+    "diagonal_offset": 0.55,
+    "pointed_top": 0.17,
+    "line_art": 0.08
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 75,
+   "rank": 0.32433750000000006,
+   "noul": 0.18,
+   "score": 1.12,
+   "pixel_rank": 0.21,
+   "mask_rank": 0.058249999999999996,
+   "atomic_agreement": 0.7887500000000001,
+   "pixel_pairs": [
+    {
+     "noul": 0.17,
+     "score": 1.1,
+     "rank": 0.2015,
+     "p_identical": 0.02
+    },
+    {
+     "noul": 0.19,
+     "score": 1.14,
+     "rank": 0.21849999999999997,
+     "p_identical": 0.02
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.05,
+    "score": 0.31,
+    "rank": 0.058249999999999996,
+    "p_identical": 0.0
+   },
+   "features": {
+    "taller_than_wide": 0.54,
+    "two_cubes": 0.18,
+    "center_diamond": 0.47,
+    "rotational_symmetry": 0.2,
+    "hexagon_outline": 0.19,
+    "diagonal_offset": 0.38,
+    "pointed_top": 0.28,
+    "line_art": 0.08
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 1456,
+   "rank": 0.32276875,
+   "noul": 0.15000000000000002,
+   "score": 1.315,
+   "pixel_rank": 0.203625,
+   "mask_rank": 0.03825,
+   "atomic_agreement": 0.8125,
+   "pixel_pairs": [
+    {
+     "noul": 0.13,
+     "score": 1.24,
+     "rank": 0.184,
+     "p_identical": 0.02
+    },
+    {
+     "noul": 0.17,
+     "score": 1.39,
+     "rank": 0.22325,
+     "p_identical": 0.03
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.03,
+    "score": 0.23,
+    "rank": 0.03825,
+    "p_identical": 0.0
+   },
+   "features": {
+    "taller_than_wide": 0.45,
+    "two_cubes": 0.29,
+    "center_diamond": 0.35,
+    "rotational_symmetry": 0.16,
+    "hexagon_outline": 0.09,
+    "diagonal_offset": 0.58,
+    "pointed_top": 0.52,
+    "line_art": 0.21
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 124,
+   "rank": 0.3207875,
+   "noul": 0.16499999999999998,
+   "score": 1.23,
+   "pixel_rank": 0.20775,
+   "mask_rank": 0.12325,
+   "atomic_agreement": 0.7275,
+   "pixel_pairs": [
+    {
+     "noul": 0.15,
+     "score": 1.22,
+     "rank": 0.1965,
+     "p_identical": 0.01
+    },
+    {
+     "noul": 0.18,
+     "score": 1.24,
+     "rank": 0.219,
+     "p_identical": 0.01
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.1,
+    "score": 0.71,
+    "rank": 0.12325,
+    "p_identical": 0.01
+   },
+   "features": {
+    "taller_than_wide": 0.57,
+    "two_cubes": 0.1,
+    "center_diamond": 0.32,
+    "rotational_symmetry": 0.36,
+    "hexagon_outline": 0.07,
+    "diagonal_offset": 0.33,
+    "pointed_top": 0.2,
+    "line_art": 0.1
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  },
+  {
+   "glyph": 790,
+   "rank": 0.32025,
+   "noul": 0.14,
+   "score": 1.17,
+   "pixel_rank": 0.18575,
+   "mask_rank": 0.12325,
+   "atomic_agreement": 0.7737499999999999,
+   "pixel_pairs": [
+    {
+     "noul": 0.16,
+     "score": 1.29,
+     "rank": 0.20875,
+     "p_identical": 0.02
+    },
+    {
+     "noul": 0.12,
+     "score": 1.05,
+     "rank": 0.16275,
+     "p_identical": 0.01
+    }
+   ],
+   "mask_pair": {
+    "noul": 0.1,
+    "score": 0.71,
+    "rank": 0.12325,
+    "p_identical": 0.01
+   },
+   "features": {
+    "taller_than_wide": 0.4,
+    "two_cubes": 0.11,
+    "center_diamond": 0.17,
+    "rotational_symmetry": 0.07,
+    "hexagon_outline": 0.06,
+    "diagonal_offset": 0.82,
+    "pointed_top": 0.14,
+    "line_art": 0.39
+   },
+   "reference_features": {
+    "taller_than_wide": 0.93,
+    "two_cubes": 0.41,
+    "center_diamond": 0.44,
+    "rotational_symmetry": 0.1,
+    "hexagon_outline": 0.17,
+    "diagonal_offset": 0.69,
+    "pointed_top": 0.36,
+    "line_art": 0.61
+   }
+  }
+ ],
+ "jev_usage": {
+  "input_tokens": 1008484,
+  "output_tokens": 65667,
+  "requests": 285,
+  "estimated_cost_usd": 0.0424
+ },
+ "model": "jev-1.14.0"
+}
